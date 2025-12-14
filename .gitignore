@@ -1,0 +1,16 @@
+.env
+credentials.json
+token.json
+zoho_token.pickle
+zoho_tokens.json
+zoho.txt
+node_modules
+.DS_Store
+dist
+dist-ssr
+*.local
+count.txt
+.env
+.nitro
+.tanstack
+.vscode
